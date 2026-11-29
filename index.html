@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Marwan Hassan Abdo | Cloud &amp; DevOps Engineer</title>
+<meta name="description" content="Marwan Hassan Abdo - AWS-certified DevOps and Cloud Engineer. Projects, certifications, experience and CV.">
+<style>
+:root {
+    --ds-page: #100d12;
+    --ds-background-1: #17131b;
+    --ds-background-2: #100d12;
+    --ds-background-3: #3a2e28;
+    --ds-white: #1c1720;
+    --ds-raised: #1c1720;
+    --ds-muted: #1c1720;
+    --ds-ink: #f4efe8;
+    --ds-ink-2: rgb(244 239 232 / 0.68);
+    --ds-ink-3: rgb(244 239 232 / 0.48);
+    --ds-ink-4: rgb(244 239 232 / 0.28);
+    --ds-hairline: rgb(244 239 232 / 0.12);
+    --pf-amber: #f0a35c;
+    --pf-amber-deep: #e36d42;
+    --pf-panel: #17131b;
+    --pf-panel-border: rgb(240 163 92 / 0.16);
+    --font-display: Georgia, 'Times New Roman', serif;
+    --font-text: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    --file-pad-x: 24px;
+}
+
+* { box-sizing: border-box; }
+
+html, body { margin: 0; padding: 0; }
+
+body {
+    background: var(--ds-page);
+    color: var(--ds-ink);
+    font-family: var(--font-text);
+    font-size: 14px;
+    line-height: 24px;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+
+.file-card {
+    width: 100%;
+    max-width: 1040px;
+    margin: 0 auto;
+    padding: 24px var(--file-pad-x);
+    background: var(--ds-page);
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    overflow-wrap: break-word;
+}
+
+@media (min-width: 768px) {
+    :root { --file-pad-x: 36px; }
+    .file-card { padding: 36px; }
+}
+
+.file-card > * { min-width: 0; }
+.file-card a { color: var(--ds-ink); }
+
+/* ---------- Group (section) ---------- */
+
+.file-group { display: flex; flex-direction: column; gap: 24px; }
+
+.file-group-head { display: flex; flex-direction: column; gap: 4px; margin: 0; }
+
+.file-group-label { margin: 0; color: var(--ds-ink-2); }
+
+.file-group-heading {
+    margin: 0;
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 21px;
+    line-height: 1.1;
+    letter-spacing: -0.025em;
+}
+
+.file-closing { margin: 0; color: var(--ds-ink-2); max-width: 72ch; }
+
+/* ---------- Hero ---------- */
+
+.pf-hero {
+    position: relative;
+    margin: -24px calc(-1 * var(--file-pad-x)) 0;
+    border-bottom: 1px solid var(--ds-hairline);
+    overflow: hidden;
+}
+
+@media (min-width: 768px) {
+    .pf-hero { margin-top: -36px; }
+}
+
+.pf-hero-img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 50% 38%;
+}
+
+.pf-hero-body {
+    position: relative;
+    padding: 180px 28px 36px;
+    background: linear-gradient(180deg, rgb(16 13 18 / 0) 0%, rgb(16 13 18 / 0.55) 42%, rgb(16 13 18 / 0.94) 78%);
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+@media (min-width: 768px) {
+    .pf-hero-body { padding: 240px 40px 44px; }
+}
+
+.pf-hero-kicker {
+    margin: 0;
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+    color: var(--pf-amber);
+}
+
+.pf-hero-name {
+    margin: 0;
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 38px;
+    line-height: 1.08;
+    letter-spacing: -0.02em;
+    color: #fdfaf5;
+    text-shadow: 0 2px 24px rgb(0 0 0 / 0.55);
+}
+
+@media (min-width: 768px) {
+    .pf-hero-name { font-size: 52px; }
+}
+
+.pf-hero-sub {
+    margin: 0;
+    font-size: 15px;
+    line-height: 24px;
+    color: rgb(244 239 232 / 0.82);
+    max-width: 560px;
+}
+
+.pf-hero-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 14px;
+}
+
+.pf-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 44px;
+    padding: 0 20px;
+    border-radius: 999px;
+    border: 1px solid rgb(244 239 232 / 0.28);
+    background: rgb(16 13 18 / 0.55);
+    color: #f4efe8;
+    font-size: 14px;
+    font-weight: 600;
+    text-decoration: none;
+    backdrop-filter: blur(6px);
+}
+
+.pf-btn:hover { border-color: var(--pf-amber); color: var(--pf-amber); }
+
+.pf-btn-primary {
+    background: linear-gradient(135deg, var(--pf-amber) 0%, var(--pf-amber-deep) 100%);
+    border-color: transparent;
+    color: #1a1208;
+    box-shadow: 0 4px 24px rgb(227 109 66 / 0.45);
+}
+
+.pf-btn-primary:hover { color: #1a1208; filter: brightness(1.08); }
+
+/* ---------- Stats ---------- */
+
+.pf-stats {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px;
+}
+
+@media (min-width: 768px) {
+    .pf-stats { grid-template-columns: repeat(4, 1fr); }
+}
+
+.pf-stat {
+    background: var(--pf-panel);
+    border: 1px solid var(--pf-panel-border);
+    border-radius: 16px;
+    padding: 18px 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.pf-stat-value {
+    font-family: var(--font-display);
+    font-weight: 400;
+    font-size: 30px;
+    color: var(--pf-amber);
+    line-height: 1.1;
+}
+
+.pf-stat-label { font-size: 12px; line-height: 18px; color: var(--ds-ink-2); }
+
+/* ---------- Text ---------- */
+
+.pf-text { margin: 0; font-size: 14px; line-height: 24px; color: var(--ds-ink-2); }
+
+/* ---------- Certifications ---------- */
+
+.pf-cert-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+
+@media (min-width: 768px) {
+    .pf-cert-grid { grid-template-columns: 1fr 1fr; }
+}
+
+.pf-cert {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    background: var(--pf-panel);
+    border: 1px solid var(--pf-panel-border);
+    border-radius: 16px;
+    padding: 18px;
+    text-decoration: none;
+}
+
+.pf-cert:hover { border-color: rgb(240 163 92 / 0.55); }
+
+.pf-cert-code {
+    align-self: flex-start;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    color: var(--pf-amber);
+    border: 1px solid rgb(240 163 92 / 0.4);
+    border-radius: 999px;
+    padding: 2px 10px;
+}
+
+.pf-cert-name { font-size: 15px; font-weight: 600; line-height: 22px; color: var(--ds-ink); }
+
+.pf-cert-meta { font-size: 12px; line-height: 18px; color: var(--ds-ink-2); }
+
+.pf-cert-verify { font-size: 12px; font-weight: 600; color: var(--pf-amber); margin-top: 2px; }
+
+/* ---------- Projects ---------- */
+
+.pf-proj-grid { display: grid; grid-template-columns: 1fr; gap: 16px; }
+
+@media (min-width: 768px) {
+    .pf-proj-grid { grid-template-columns: 1fr 1fr; }
+}
+
+.pf-proj {
+    display: flex;
+    flex-direction: column;
+    background: var(--pf-panel);
+    border: 1px solid var(--pf-panel-border);
+    border-radius: 16px;
+    overflow: hidden;
+    text-decoration: none;
+}
+
+.pf-proj:hover { border-color: rgb(240 163 92 / 0.55); }
+
+.pf-proj-img {
+    width: 100%;
+    aspect-ratio: 10 / 3;
+    object-fit: cover;
+    display: block;
+    border-bottom: 1px solid var(--ds-hairline);
+}
+
+.pf-proj-body {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    padding: 16px 18px 18px;
+}
+
+.pf-proj-tag {
+    align-self: flex-start;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    color: var(--pf-amber);
+}
+
+.pf-proj-name { font-size: 16px; font-weight: 600; line-height: 22px; color: var(--ds-ink); }
+
+.pf-proj-detail { font-size: 13px; line-height: 20px; color: var(--ds-ink-2); }
+
+.pf-proj-link { font-size: 12px; font-weight: 600; color: var(--pf-amber); margin-top: 4px; }
+
+/* ---------- Timeline ---------- */
+
+.pf-timeline { display: flex; flex-direction: column; gap: 20px; }
+
+.pf-job {
+    border-left: 2px solid rgb(240 163 92 / 0.35);
+    padding-left: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.pf-job-head {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: space-between;
+    gap: 4px 12px;
+}
+
+.pf-job-role { font-size: 15px; font-weight: 600; line-height: 22px; color: var(--ds-ink); }
+
+.pf-job-dates { font-size: 12px; font-weight: 600; color: var(--pf-amber); white-space: nowrap; }
+
+.pf-job-org { font-size: 13px; color: var(--ds-ink-2); }
+
+.pf-job-points {
+    margin: 2px 0 0;
+    padding-left: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    font-size: 13px;
+    line-height: 20px;
+    color: var(--ds-ink-2);
+}
+
+.pf-job-detail { font-size: 13px; line-height: 20px; }
+
+/* ---------- Skills ---------- */
+
+.pf-skill-grid { display: grid; grid-template-columns: 1fr; gap: 12px; }
+
+@media (min-width: 768px) {
+    .pf-skill-grid { grid-template-columns: 1fr 1fr; }
+}
+
+.pf-skill {
+    background: var(--pf-panel);
+    border: 1px solid var(--pf-panel-border);
+    border-radius: 16px;
+    padding: 16px 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.pf-skill-cat { font-size: 13px; font-weight: 600; color: var(--pf-amber); }
+
+.pf-skill-items { font-size: 13px; line-height: 20px; color: var(--ds-ink-2); }
+</style>
+</head>
+<body>
+<main class="file-card">
+
+    <div class="pf-hero">
+        <img class="pf-hero-img" src="images/hero.png" alt="Glowing infinity symbol connected to cloud, server and shield icons on a dark network">
+        <div class="pf-hero-body">
+            <p class="pf-hero-kicker">DevOps &amp; Cloud Engineer</p>
+            <h1 class="pf-hero-name">Marwan Hassan Abdo</h1>
+            <p class="pf-hero-sub">AWS-certified engineer building secure, automated cloud infrastructure, now growing across Azure.</p>
+            <div class="pf-hero-actions">
+                <a class="pf-btn pf-btn-primary" href="https://drive.google.com/file/d/1WGabjBRPULwYN9YkTMqu_DOBiqsUnYbi/view">View CV</a>
+                <a class="pf-btn" href="https://www.linkedin.com/in/marwannhassan">LinkedIn</a>
+                <a class="pf-btn" href="https://github.com/MarwannHassan">GitHub</a>
+                <a class="pf-btn" href="mailto:marwan.h.abdo@gmail.com">Email</a>
+            </div>
+        </div>
+    </div>
+
+    <div class="pf-stats">
+        <div class="pf-stat"><span class="pf-stat-value">15+</span><span class="pf-stat-label">Hands-on AWS architecture scenarios</span></div>
+        <div class="pf-stat"><span class="pf-stat-value">9</span><span class="pf-stat-label">Documented public repositories</span></div>
+        <div class="pf-stat"><span class="pf-stat-value">4</span><span class="pf-stat-label">Active certifications</span></div>
+        <div class="pf-stat"><span class="pf-stat-value">3</span><span class="pf-stat-label">Training scholarships</span></div>
+    </div>
+
+    <section class="file-group">
+        <div class="file-group-head">
+            <h2 class="file-group-heading">About</h2>
+        </div>
+        <p class="pf-text">
+            I'm a Computer Science graduate focused on cloud engineering, multi-cloud infrastructure and DevOps.
+            My foundation in Linux, cloud and automation was built through the DEPI and NTI scholarship programs and
+            internships at BARQ Systems and HD Bank, and sharpened by building 15+ hands-on AWS architecture
+            projects, each published on GitHub with an architecture diagram, step-by-step implementation and
+            validation evidence.
+        </p>
+    </section>
+
+    <section class="file-group">
+        <div class="file-group-head">
+            <p class="file-group-label">All four verifiable online</p>
+            <h2 class="file-group-heading">Certifications</h2>
+        </div>
+        <div class="pf-cert-grid">
+            <a class="pf-cert" href="https://cp.certmetrics.com/amazon/en/public/verify/credential/45d2b43b771e49169522d17c4f687bc6">
+                <span class="pf-cert-code">SAA-C03</span>
+                <span class="pf-cert-name">AWS Certified Solutions Architect – Associate</span>
+                <span class="pf-cert-meta">Amazon Web Services · Issued Oct 2026 · valid to Oct 2029</span>
+                <span class="pf-cert-verify">Verify ↗</span>
+            </a>
+            <a class="pf-cert" href="https://cp.certmetrics.com/amazon/en/public/verify/credential/dcd4b844f06e44f081577e586aaff9bf">
+                <span class="pf-cert-code">CLF-C02</span>
+                <span class="pf-cert-name">AWS Certified Cloud Practitioner</span>
+                <span class="pf-cert-meta">Amazon Web Services · Issued Aug 2026</span>
+                <span class="pf-cert-verify">Verify ↗</span>
+            </a>
+            <a class="pf-cert" href="https://www.credly.com/badges/469208e7-4691-436d-8080-3c8897418123">
+                <span class="pf-cert-code">RH124</span>
+                <span class="pf-cert-name">Red Hat System Administration I</span>
+                <span class="pf-cert-meta">Red Hat Academy · RHEL 10</span>
+                <span class="pf-cert-verify">Verify ↗</span>
+            </a>
+            <a class="pf-cert" href="https://www.credly.com/badges/ef75a570-1697-4b34-bdbb-3220ad512b80">
+                <span class="pf-cert-code">RH134</span>
+                <span class="pf-cert-name">Red Hat System Administration II</span>
+                <span class="pf-cert-meta">Red Hat Academy · RHEL 10</span>
+                <span class="pf-cert-verify">Verify ↗</span>
+            </a>
+        </div>
+    </section>
+
+    <section class="file-group">
+        <div class="file-group-head">
+            <p class="file-group-label">9 public repositories, each with a diagram and validation steps</p>
+            <h2 class="file-group-heading">Featured projects</h2>
+        </div>
+        <div class="pf-proj-grid">
+            <a class="pf-proj" href="https://github.com/MarwannHassan/Hub-And-Spoke">
+                <img class="pf-proj-img" src="images/hub-spoke.png" alt="Hub-and-Spoke with Centralized Network Firewall banner">
+                <span class="pf-proj-body">
+                    <span class="pf-proj-tag">AWS Networking</span>
+                    <span class="pf-proj-name">Hub-and-Spoke with Centralized Network Firewall</span>
+                    <span class="pf-proj-detail">Transit Gateway hub-and-spoke with centralized ingress, egress and inter-VPC traffic inspection through AWS Network Firewall, with CloudFront, WAF and an Auto Scaling workload behind load balancers.</span>
+                    <span class="pf-proj-link">View on GitHub ↗</span>
+                </span>
+            </a>
+            <a class="pf-proj" href="https://github.com/MarwannHassan/AWS-Client-VPN">
+                <img class="pf-proj-img" src="images/client-vpn.png" alt="AWS Client VPN with Mutual TLS banner">
+                <span class="pf-proj-body">
+                    <span class="pf-proj-tag">AWS Security</span>
+                    <span class="pf-proj-name">AWS Client VPN with Mutual TLS</span>
+                    <span class="pf-proj-detail">Certificate-based Client VPN endpoint: easy-rsa PKI, server certificate imported to ACM, authorization rules, and private VPC access for a Windows client.</span>
+                    <span class="pf-proj-link">View on GitHub ↗</span>
+                </span>
+            </a>
+            <a class="pf-proj" href="https://github.com/MarwannHassan/AWS-DMS-Cross-Region-Migration">
+                <img class="pf-proj-img" src="images/dms.png" alt="Cross-Region MySQL Migration with AWS DMS banner">
+                <span class="pf-proj-body">
+                    <span class="pf-proj-tag">AWS Migration</span>
+                    <span class="pf-proj-name">Cross-Region MySQL Migration with AWS DMS</span>
+                    <span class="pf-proj-detail">Full Load + CDC replication between EC2-hosted MySQL servers in two Regions, with VPC peering, a premigration assessment, data validation and a rehearsed cutover.</span>
+                    <span class="pf-proj-link">View on GitHub ↗</span>
+                </span>
+            </a>
+            <a class="pf-proj" href="https://github.com/MarwannHassan/AWS-Elastic-Disaster-Recovery">
+                <img class="pf-proj-img" src="images/drs.png" alt="AWS Elastic Disaster Recovery banner">
+                <span class="pf-proj-body">
+                    <span class="pf-proj-tag">AWS Resilience</span>
+                    <span class="pf-proj-name">AWS Elastic Disaster Recovery</span>
+                    <span class="pf-proj-detail">Cross-region disaster recovery for an EC2-hosted Node.js/PostgreSQL app: continuous replication from London to N. Virginia, failover, reverse replication and failback.</span>
+                    <span class="pf-proj-link">View on GitHub ↗</span>
+                </span>
+            </a>
+            <a class="pf-proj" href="https://github.com/MarwannHassan/AWS-Backup-Restore">
+                <img class="pf-proj-img" src="images/backup-restore.png" alt="AWS Backup &amp; Restore banner">
+                <span class="pf-proj-body">
+                    <span class="pf-proj-tag">AWS Resilience</span>
+                    <span class="pf-proj-name">AWS Backup &amp; Restore</span>
+                    <span class="pf-proj-detail">Backup vaults and plans protecting EC2, EBS, EFS and S3, with restores validated into new resources.</span>
+                    <span class="pf-proj-link">View on GitHub ↗</span>
+                </span>
+            </a>
+            <a class="pf-proj" href="https://github.com/MarwannHassan/AWS-DataSync">
+                <img class="pf-proj-img" src="images/datasync.jpg" alt="AWS DataSync: Amazon EFS to Amazon S3 banner">
+                <span class="pf-proj-body">
+                    <span class="pf-proj-tag">AWS Storage</span>
+                    <span class="pf-proj-name">AWS DataSync: Amazon EFS to Amazon S3</span>
+                    <span class="pf-proj-detail">A shared EFS file system copied into S3 with AWS DataSync over an NFS mount on EC2, with verification and incremental transfer runs.</span>
+                    <span class="pf-proj-link">View on GitHub ↗</span>
+                </span>
+            </a>
+            <a class="pf-proj" href="https://github.com/MarwannHassan/DEPI-Project">
+                <img class="pf-proj-img" src="images/depi.jpg" alt="Kubernetes E-Commerce Platform banner">
+                <span class="pf-proj-body">
+                    <span class="pf-proj-tag">DevOps · DEPI graduation</span>
+                    <span class="pf-proj-name">Kubernetes E-Commerce Platform</span>
+                    <span class="pf-proj-detail">Flask store on a self-built kubeadm cluster on AWS EC2. My Ansible roles provision the nodes; I also built the app, the Docker image, and the Prometheus/Grafana monitoring with alerts to Slack. Team project; this repo holds the parts I built.</span>
+                    <span class="pf-proj-link">View on GitHub ↗</span>
+                </span>
+            </a>
+            <a class="pf-proj" href="https://github.com/MarwannHassan/Spare-car">
+                <img class="pf-proj-img" src="images/sparecar.png" alt="SpareCar banner">
+                <span class="pf-proj-body">
+                    <span class="pf-proj-tag">DevOps · Cloud-native</span>
+                    <span class="pf-proj-name">SpareCar</span>
+                    <span class="pf-proj-detail">Car parts marketplace: React front end, Node.js services and MongoDB, containerized and deployed on a self-managed kubeadm Kubernetes cluster on AWS, provisioned with Ansible.</span>
+                    <span class="pf-proj-link">View on GitHub ↗</span>
+                </span>
+            </a>
+            <a class="pf-proj" href="https://github.com/MarwannHassan/uipath_rpa">
+                <img class="pf-proj-img" src="images/uipath.jpg" alt="UiPath RPA Travel Automation banner">
+                <span class="pf-proj-body">
+                    <span class="pf-proj-tag">Automation · Training project</span>
+                    <span class="pf-proj-name">UiPath RPA Travel Automation</span>
+                    <span class="pf-proj-detail">Supplier travel request emails turned into purchase requisitions: a Dispatcher validates and queues the work, and an REFramework Performer fills the procurement portal, matches the invoice PDF and saves the PR.</span>
+                    <span class="pf-proj-link">View on GitHub ↗</span>
+                </span>
+            </a>
+        </div>
+    </section>
+
+    <section class="file-group">
+        <div class="file-group-head">
+            <h2 class="file-group-heading">Experience</h2>
+        </div>
+        <div class="pf-timeline">
+            <div class="pf-job">
+                <div class="pf-job-head">
+                    <span class="pf-job-role">Multi Cloud Intern</span>
+                    <span class="pf-job-dates">Sep 2026 – Present</span>
+                </div>
+                <span class="pf-job-org">GBG (Global Brands Group), New Cairo</span>
+                <ul class="pf-job-points">
+                    <li>Built and ran 15+ hands-on AWS architecture scenarios end to end, from networking and security to migration, backup and disaster recovery.</li>
+                    <li>Worked with advanced AWS services such as AWS Transform, and implemented scenarios including hub-and-spoke networking and cross-region migrations.</li>
+                    <li>Currently expanding into Microsoft Azure as part of a multi-cloud training track.</li>
+                </ul>
+            </div>
+            <div class="pf-job">
+                <div class="pf-job-head">
+                    <span class="pf-job-role">RPA Automation Intern</span>
+                    <span class="pf-job-dates">Jul 2026 – Sep 2026</span>
+                </div>
+                <span class="pf-job-org">BARQ Systems, Maadi Technology Park</span>
+                <ul class="pf-job-points">
+                    <li>Learned RPA from the ground up, building a solid foundation in UiPath and the REFramework Dispatcher/Performer architecture.</li>
+                    <li>Delivered a project based on a real company use case: automating the flow from supplier emails to purchase requisitions.</li>
+                </ul>
+            </div>
+            <div class="pf-job">
+                <div class="pf-job-head">
+                    <span class="pf-job-role">Network Security Intern</span>
+                    <span class="pf-job-dates">May 2026 – Jun 2026</span>
+                </div>
+                <span class="pf-job-org">BARQ Systems, Maadi Technology Park</span>
+                <ul class="pf-job-points">
+                    <li>Configured and managed Juniper devices and FortiGate firewalls in enterprise environments.</li>
+                    <li>Built practical understanding of networking fundamentals, security principles and firewall technologies.</li>
+                </ul>
+            </div>
+            <div class="pf-job">
+                <div class="pf-job-head">
+                    <span class="pf-job-role">Banking Intern</span>
+                    <span class="pf-job-dates">Jul 2024 – Sep 2024</span>
+                </div>
+                <span class="pf-job-org">HD Bank, Main Branch, Mohandessin</span>
+                <ul class="pf-job-points">
+                    <li>Operated the T24 core banking system and supported digital banking operations.</li>
+                    <li>Assisted in testing and verifying core banking modules.</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section class="file-group">
+        <div class="file-group-head">
+            <h2 class="file-group-heading">Training &amp; scholarships</h2>
+        </div>
+        <div class="pf-timeline">
+            <div class="pf-job">
+                <div class="pf-job-head">
+                    <span class="pf-job-role">Linux Administration, National Telecommunications Institute (NTI)</span>
+                    <span class="pf-job-dates">Jun 2026 – Aug 2026</span>
+                </div>
+                <span class="pf-job-org">Scholarship</span>
+                <p class="pf-text pf-job-detail">Red Hat System Administration I and II on RHEL 10: users and permissions, RPM/DNF, services, storage and LVM.</p>
+            </div>
+            <div class="pf-job">
+                <div class="pf-job-head">
+                    <span class="pf-job-role">Cloud, National Telecommunications Institute (NTI)</span>
+                    <span class="pf-job-dates">Jan 2026 – Apr 2026</span>
+                </div>
+                <span class="pf-job-org">Scholarship</span>
+                <p class="pf-text pf-job-detail">120 hours of AWS Cloud management, architecture, security and operations: 25+ AWS Academy modules and 20+ hands-on labs, plus 2 delivered projects.</p>
+            </div>
+            <div class="pf-job">
+                <div class="pf-job-head">
+                    <span class="pf-job-role">DevOps, Digital Egypt Pioneers Initiative (DEPI)</span>
+                    <span class="pf-job-dates">Jun 2025 – Dec 2025</span>
+                </div>
+                <span class="pf-job-org">Scholarship</span>
+                <p class="pf-text pf-job-detail">Linux, Ansible, Docker, Jenkins CI/CD, Kubernetes, Terraform and AWS, with monitoring on Prometheus and Grafana.</p>
+            </div>
+            <div class="pf-job">
+                <div class="pf-job-head">
+                    <span class="pf-job-role">DevOps Bootcamp, Sprints (Microsoft Partnership)</span>
+                    <span class="pf-job-dates">Sep 2025</span>
+                </div>
+                <span class="pf-job-org">Course</span>
+                <p class="pf-text pf-job-detail">40-hour program covering containerization, SDLC and AWS cloud fundamentals.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="file-group">
+        <div class="file-group-head">
+            <h2 class="file-group-heading">Technical skills</h2>
+        </div>
+        <div class="pf-skill-grid">
+            <div class="pf-skill">
+                <span class="pf-skill-cat">Cloud</span>
+                <span class="pf-skill-items">AWS (EC2, S3, IAM, VPC, Transit Gateway, DMS, DataSync, Backup, DRS, Client VPN) · Cloud architecture, security, cost optimization · Azure (learning)</span>
+            </div>
+            <div class="pf-skill">
+                <span class="pf-skill-cat">DevOps &amp; IaC</span>
+                <span class="pf-skill-items">Docker · Kubernetes (kubeadm) · Jenkins · Ansible · Terraform</span>
+            </div>
+            <div class="pf-skill">
+                <span class="pf-skill-cat">Automation</span>
+                <span class="pf-skill-items">UiPath · REFramework · Dispatcher/Performer · Orchestrator queues</span>
+            </div>
+            <div class="pf-skill">
+                <span class="pf-skill-cat">Linux &amp; Networking</span>
+                <span class="pf-skill-items">Linux administration (RHEL 10) · Bash · LVM · Networking fundamentals · Juniper · FortiGate</span>
+            </div>
+            <div class="pf-skill">
+                <span class="pf-skill-cat">Monitoring</span>
+                <span class="pf-skill-items">Prometheus · Grafana · Alertmanager</span>
+            </div>
+            <div class="pf-skill">
+                <span class="pf-skill-cat">Version Control</span>
+                <span class="pf-skill-items">Git · GitHub</span>
+            </div>
+        </div>
+    </section>
+
+    <section class="file-group">
+        <div class="file-group-head">
+            <h2 class="file-group-heading">Education &amp; languages</h2>
+        </div>
+        <div class="pf-timeline">
+            <div class="pf-job">
+                <div class="pf-job-head">
+                    <span class="pf-job-role">B.Sc. in Computer Science, 6 October University, Cairo</span>
+                    <span class="pf-job-dates">Sep 2022 – Jun 2026</span>
+                </div>
+            </div>
+            <div class="pf-job">
+                <div class="pf-job-head">
+                    <span class="pf-job-role">Languages</span>
+                    <span class="pf-job-dates">Arabic native · English professional working proficiency</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <p class="file-closing">Cairo, Egypt · marwan.h.abdo@gmail.com · +20 101 962 1547. Built from Marwan's GitHub repositories and his CV of 28 Nov 2026.</p>
+
+</main>
+</body>
+</html>
